@@ -16,8 +16,7 @@ class PendaftaranReguler extends Pendaftaran {
 
     // Implementasi metode abstrak untuk menghitung biaya (Contoh: Reguler ada tambahan biaya gedung 500.000)
     public function hitungTotalBiaya() {
-        $biayaGedung = 500000;
-        return $this->biayaPendaftaranDasar + $biayaGedung;
+    return $this->biayaPendaftaranDasar;
     }
 
     // Implementasi metode abstrak untuk menampilkan info jalur

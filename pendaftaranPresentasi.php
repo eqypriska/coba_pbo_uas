@@ -15,8 +15,8 @@ class PendaftaranPrestasi extends Pendaftaran {
 
     // Implementasi metode abstrak (Contoh: Jalur prestasi mendapatkan potongan biaya pendaftaran dasar sebesar 50%)
     public function hitungTotalBiaya() {
-        $diskon = 0.5 * $this->biayaPendaftaranDasar;
-        return $this->biayaPendaftaranDasar - $diskon;
+    $potongan = 50000;
+    return $this->biayaPendaftaranDasar - $potongan;
     }
 
     public function tampilkanInfoJalur() {

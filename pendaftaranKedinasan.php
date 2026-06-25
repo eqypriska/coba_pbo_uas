@@ -15,7 +15,7 @@ class PendaftaranKedinasan extends Pendaftaran {
 
     // Implementasi metode abstrak (Contoh: Jalur kedinasan gratis biaya pendaftaran karena ditanggung sponsor)
     public function hitungTotalBiaya() {
-        return 0; 
+    return $this->biayaPendaftaranDasar * 1.25;
     }
 
     public function tampilkanInfoJalur() {
